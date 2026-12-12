@@ -1,0 +1,11 @@
+:root { --bg: #ffffff; --text: #1a1a1a; --muted: #666666; --link: #1772d0; }
+[data-theme=dark] { --bg: #222222; --text: #e0e0e0; --muted: #aaaaaa; --link: #3a8fff; }
+html, body { background: var(--bg); color: var(--text); margin: 0; }
+body { font-family: Georgia, "Times New Roman", serif; font-size: 19px; line-height: 1.7; }
+header { max-width: 680px; margin: 0 auto; padding: 20px 20px 0; display: flex; justify-content: space-between; align-items: center; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 15px; }
+header a { color: var(--link); text-decoration: none; }
+#theme-toggle { background: none; border: 1px solid var(--muted); color: var(--text); border-radius: 50%; width: 32px; height: 32px; font-size: 16px; cursor: pointer; }
+main { max-width: 680px; margin: 0 auto; padding: 20px 20px 80px; }
+h1 { font-weight: normal; font-size: 34px; margin: 40px 0 8px; }
+.meta { color: var(--muted); font-size: 15px; font-style: italic; margin-bottom: 40px; }
+article p { margin: 0 0 1.2em; }
