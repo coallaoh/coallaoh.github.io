@@ -9,3 +9,5 @@ main { max-width: 680px; margin: 0 auto; padding: 20px 20px 80px; }
 h1 { font-weight: normal; font-size: 34px; margin: 40px 0 8px; }
 .meta { color: var(--muted); font-size: 15px; font-style: italic; margin-bottom: 40px; }
 article p { margin: 0 0 1.2em; }
+.reply { margin-top: 3em; padding-top: 1.2em; border-top: 1px solid var(--muted); color: var(--muted); font-size: 16px; font-style: italic; }
+.reply a { color: var(--link); }
