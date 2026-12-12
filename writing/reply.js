@@ -1,12 +1,6 @@
 (function () {
-  var open = document.getElementById('reply-open');
   var form = document.getElementById('reply-form');
   var status = document.getElementById('reply-status');
-  open.addEventListener('click', function () {
-    open.hidden = true;
-    form.hidden = false;
-    form.message.focus();
-  });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var send = form.querySelector('button[type=submit]');
