@@ -9,5 +9,11 @@ main { max-width: 680px; margin: 0 auto; padding: 20px 20px 80px; }
 h1 { font-weight: normal; font-size: 34px; margin: 40px 0 8px; }
 .meta { color: var(--muted); font-size: 15px; font-style: italic; margin-bottom: 40px; }
 article p { margin: 0 0 1.2em; }
-.reply { margin-top: 3em; padding-top: 1.2em; border-top: 1px solid var(--muted); color: var(--muted); font-size: 16px; font-style: italic; }
-.reply a { color: var(--link); }
+.reply { margin-top: 3em; padding-top: 1.2em; border-top: 1px solid var(--muted); font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 16px; }
+.reply p { color: var(--muted); font-style: italic; }
+.reply button { background: none; border: 1px solid var(--link); color: var(--link); border-radius: 6px; padding: 8px 16px; font-size: 16px; cursor: pointer; }
+.reply button:disabled { opacity: 0.5; cursor: default; }
+.reply form { display: flex; flex-direction: column; gap: 10px; }
+.reply textarea, .reply input { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--muted); border-radius: 6px; padding: 10px; }
+.reply .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.reply form button { align-self: flex-start; }
