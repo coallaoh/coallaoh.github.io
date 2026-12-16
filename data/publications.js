@@ -1,6 +1,28 @@
 // Publications data in JSON format
 const publicationsData = [
   {
+    "id": "won2026failstep",
+    "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+    "authors": [
+      "yunjae_won",
+      "hyeonbin_hwang",
+      "minjoon_seo",
+      "seong_joon_oh"
+    ],
+    "venue": "arXiv",
+    "year": "2026",
+    "url": "https://arxiv.org/abs/2612.15491",
+    "bibtex": "@article{won2026failstep,\n  title={Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers},\n  author={Won, Yunjae and Hwang, Hyeonbin and Seo, Minjoon and Oh, Seong Joon},\n  journal={arXiv preprint arXiv:2612.15491},\n  year={2026}\n}",
+    "image": "pictures/won2026failstep-thumb.png",
+    "image_alt": "A ball tumbling down a staircase",
+    "links": [],
+    "abstract": "A student model can learn from the gap between a good teacher and a worse one. Earlier methods needed a separately trained teacher for each task. We instead take one strong model and write a short instruction that tells it to reason badly. Steering the teacher towards mistakes helps the student on maths reasoning far more than steering it towards better answers. We explain why with the Steering-Success Rate, the chance that the steered model really does worse or better than the original.",
+    "rtai_tags": [
+      "ReLM",
+      "ALM"
+    ]
+  },
+  {
     "id": "sonthalia2026three",
     "title": "Do vision models know that three is three?",
     "authors": [
