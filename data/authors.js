@@ -1271,6 +1271,25 @@ const authorsData = {
       "id": "paul_gavrikov",
       "name": "Paul Gavrikov",
       "url": "https://paulgavrikov.github.io/"
+    },
+    {
+      "id": "muhammad_bilal",
+      "name": "Muhammad Bilal"
+    },
+    {
+      "id": "julia_grabinski",
+      "name": "Julia Grabinski",
+      "url": "https://scholar.google.com/citations?user=V9ry9KcAAAAJ"
+    },
+    {
+      "id": "hilde_kuehne",
+      "name": "Hilde Kuehne",
+      "url": "https://hildekuehne.github.io/"
+    },
+    {
+      "id": "bernard_ghanem",
+      "name": "Bernard Ghanem",
+      "url": "https://ivul.kaust.edu.sa/"
     }
   ]
 };
