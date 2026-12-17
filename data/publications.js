@@ -1,6 +1,101 @@
 // Publications data in JSON format
 const publicationsData = [
   {
+    "id": "bilal2027subset",
+    "title": "When Does a Random Subset Preserve the Full-Benchmark Model Ranking?",
+    "authors": [
+      "muhammad_bilal",
+      "alexander_rubinstein",
+      "arnas_uselis",
+      "seong_joon_oh"
+    ],
+    "venue": "ICLR",
+    "year": "2027",
+    "url": "https://openreview.net/forum?id=Ug58KFaQ34",
+    "bibtex": "@inproceedings{bilal2027subset,\n  title={When Does a Random Subset Preserve the Full-Benchmark Model Ranking?},\n  author={Bilal, Muhammad and Rubinstein, Alexander and Uselis, Arnas and Oh, Seong Joon},\n  booktitle={International Conference on Learning Representations (ICLR)},\n  year={2027}\n}",
+    "image": "pictures/bilal2027subset-thumb.png",
+    "image_alt": "A ladle scooping from a pot of soup",
+    "links": [
+      {
+        "text": "OpenReview",
+        "url": "https://openreview.net/forum?id=Ug58KFaQ34"
+      },
+      {
+        "text": "PDF",
+        "url": "https://openreview.net/pdf?id=Ug58KFaQ34"
+      }
+    ],
+    "abstract": "Evaluating a language model on a whole benchmark is expensive, so people often test on a random subset of questions. How many questions are enough? The answer depends less on the subset size than on how well the questions separate the models being compared. We measure this and predict how closely a random subset will reproduce the full ranking, across 114 benchmarks. The same measure tells you how many questions you need, and warns when similar models make a benchmark less informative.",
+    "rtai_tags": [
+      "ELM"
+    ]
+  },
+  {
+    "id": "gavrikov2027samesame",
+    "title": "Same same, but different: VLMs Do Not Recognize Features Equally Anywhere in an Image",
+    "authors": [
+      "paul_gavrikov",
+      "julia_grabinski",
+      "arnas_uselis",
+      "seong_joon_oh",
+      "hilde_kuehne",
+      "bernard_ghanem"
+    ],
+    "venue": "ICLR",
+    "year": "2027",
+    "url": "https://openreview.net/forum?id=xpIRkLYjSV",
+    "bibtex": "@inproceedings{gavrikov2027samesame,\n  title={Same same, but different: VLMs Do Not Recognize Features Equally Anywhere in an Image},\n  author={Gavrikov, Paul and Grabinski, Julia and Uselis, Arnas and Oh, Seong Joon and Kuehne, Hilde and Ghanem, Bernard},\n  booktitle={International Conference on Learning Representations (ICLR)},\n  year={2027}\n}",
+    "image": "pictures/gavrikov2027samesame-thumb.png",
+    "image_alt": "Two identical stars at different spots on a grid",
+    "links": [
+      {
+        "text": "OpenReview",
+        "url": "https://openreview.net/forum?id=xpIRkLYjSV"
+      },
+      {
+        "text": "PDF",
+        "url": "https://openreview.net/pdf?id=xpIRkLYjSV"
+      }
+    ],
+    "abstract": "Vision-language models should spot a feature wherever it sits in an image. With controlled synthetic images, we show that they do not. Simple features inside one image patch are found reliably, but more complex and combined features are recognised much better in some positions than others. Enlarging a feature over more patches helps, while distractors and longer inputs hurt. Where and how visual information is spread across tokens still shapes what these models see.",
+    "rtai_tags": [
+      "VLM",
+      "MLLM"
+    ]
+  },
+  {
+    "id": "peng2027bindsplit",
+    "title": "BindSplit: Benchmarking Seen and Unseen Compositional Generalization in VLMs",
+    "authors": [
+      "shuman_peng",
+      "arnas_uselis",
+      "darina_koishigarina",
+      "martin_ester",
+      "seong_joon_oh"
+    ],
+    "venue": "ICLR",
+    "year": "2027",
+    "url": "https://openreview.net/forum?id=FhQVcAsQCC",
+    "bibtex": "@inproceedings{peng2027bindsplit,\n  title={BindSplit: Benchmarking Seen and Unseen Compositional Generalization in VLMs},\n  author={Peng, Shuman and Uselis, Arnas and Koishigarina, Darina and Ester, Martin and Oh, Seong Joon},\n  booktitle={International Conference on Learning Representations (ICLR)},\n  year={2027}\n}",
+    "image": "pictures/peng2027bindsplit-thumb.png",
+    "image_alt": "A pair of scissors cutting a ribbon in two",
+    "links": [
+      {
+        "text": "OpenReview",
+        "url": "https://openreview.net/forum?id=FhQVcAsQCC"
+      },
+      {
+        "text": "PDF",
+        "url": "https://openreview.net/pdf?id=FhQVcAsQCC"
+      }
+    ],
+    "abstract": "Compositional benchmarks are meant to test whether vision-language models understand new combinations of familiar concepts, such as a purple banana. We find that existing benchmarks hold very few combinations that are actually absent from training data. BindSplit Bench fixes this with matched sets of seen and unseen attribute-object pairs. Across 75 models, accuracy drops on unseen pairs for 72 of them, so progress on existing benchmarks overstates true compositional generalisation.",
+    "rtai_tags": [
+      "CoGe",
+      "VLM"
+    ]
+  },
+  {
     "id": "won2026failstep",
     "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
     "authors": [
@@ -9,10 +104,10 @@ const publicationsData = [
       "minjoon_seo",
       "seong_joon_oh"
     ],
-    "venue": "arXiv",
-    "year": "2026",
+    "venue": "ICLR",
+    "year": "2027",
     "url": "https://arxiv.org/abs/2612.15491",
-    "bibtex": "@article{won2026failstep,\n  title={Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers},\n  author={Won, Yunjae and Hwang, Hyeonbin and Seo, Minjoon and Oh, Seong Joon},\n  journal={arXiv preprint arXiv:2612.15491},\n  year={2026}\n}",
+    "bibtex": "@inproceedings{won2026failstep,\n  title={Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers},\n  author={Won, Yunjae and Hwang, Hyeonbin and Seo, Minjoon and Oh, Seong Joon},\n  booktitle={International Conference on Learning Representations (ICLR)},\n  year={2027}\n}",
     "image": "pictures/won2026failstep-thumb.png",
     "image_alt": "A ball tumbling down a staircase",
     "links": [],
@@ -20,6 +115,59 @@ const publicationsData = [
     "rtai_tags": [
       "ReLM",
       "ALM"
+    ]
+  },
+  {
+    "id": "sonthalia2026bottle",
+    "title": "Agent in a Bottle: Can LLM Agents Turn Their Capabilities Into Cheap, Scalable Artifacts?",
+    "authors": [
+      "ankit_sonthalia",
+      "haritz_puerto",
+      "alexander_rubinstein",
+      "martin_gubri",
+      "seong_joon_oh"
+    ],
+    "venue": "ICLR",
+    "year": "2027",
+    "url": "https://arxiv.org/abs/2610.08775",
+    "bibtex": "@inproceedings{sonthalia2026bottle,\n  title={Agent in a Bottle: Can LLM Agents Turn Their Capabilities Into Cheap, Scalable Artifacts?},\n  author={Sonthalia, Ankit and Puerto, Haritz and Rubinstein, Alexander and Gubri, Martin and Oh, Seong Joon},\n  booktitle={International Conference on Learning Representations (ICLR)},\n  year={2027}\n}",
+    "image": "pictures/sonthalia2026bottle-thumb.png",
+    "image_alt": "A glass bottle with a small friendly robot curled up inside it, corked",
+    "links": [
+      {
+        "text": "Project",
+        "url": "https://bottled-agents.com/"
+      }
+    ],
+    "abstract": "Calling a large language model for millions of similar tasks can be expensive. BOTTLED tests whether an AI agent can build a reusable programme or small model instead, under fixed budgets. Strong task performance does not always translate into good reusable solutions, but successful agents can cut costs substantially.",
+    "rtai_tags": [
+      "LLMAG"
+    ]
+  },
+  {
+    "id": "evgenii2026futureprobes",
+    "title": "Predicting Future Behaviors in Reasoning Models Enables Better Steering",
+    "authors": [
+      "evgenii_kortukov",
+      "piotr_komorowski",
+      "florian_klein",
+      "paula_engl",
+      "gabriele_sarti",
+      "seong_joon_oh",
+      "sebastian_lapuschkin",
+      "wojciech_samek"
+    ],
+    "venue": "ICLR",
+    "year": "2027",
+    "url": "https://arxiv.org/abs/2606.11172",
+    "bibtex": "@inproceedings{evgenii2026futureprobes,\n  title={Predicting Future Behaviors in Reasoning Models Enables Better Steering},\n  author={Kortukov, Evgenii and Komorowski, Piotr and Klein, Florian and Engl, Paula and Sarti, Gabriele and Oh, Seong Joon and Lapuschkin, Sebastian and Samek, Wojciech},\n  booktitle={International Conference on Learning Representations (ICLR)},\n  year={2027}\n}",
+    "image": "pictures/evgenii2026futureprobes-thumb.png",
+    "image_alt": "A crystal ball with a small arrow inside it",
+    "links": [],
+    "abstract": "To steer a reasoning model, you have to act before it does, not after. Existing methods read internal features that merely detect behaviour in text the model has already written, which says little about what comes next. We instead train probes to forecast future behaviour from mid-reasoning, then steer by picking the sentence most likely to lead where we want. This removes almost all of the quality loss that activation steering causes, and even works in cases where activation steering fails outright.",
+    "rtai_tags": [
+      "LRM",
+      "LLMSV"
     ]
   },
   {
@@ -120,33 +268,6 @@ const publicationsData = [
     "rtai_tags": [
       "TDI",
       "ELM"
-    ]
-  },
-  {
-    "id": "sonthalia2026bottle",
-    "title": "Agent in a Bottle: Can LLM Agents Turn Their Capabilities Into Cheap, Scalable Artifacts?",
-    "authors": [
-      "ankit_sonthalia",
-      "haritz_puerto",
-      "alexander_rubinstein",
-      "martin_gubri",
-      "seong_joon_oh"
-    ],
-    "venue": "arXiv",
-    "year": "2026",
-    "url": "https://arxiv.org/abs/2610.08775",
-    "bibtex": "@article{sonthalia2026bottle,\n  title={Agent in a Bottle: Can LLM Agents Turn Their Capabilities Into Cheap, Scalable Artifacts?},\n  author={Sonthalia, Ankit and Puerto, Haritz and Rubinstein, Alexander and Gubri, Martin and Oh, Seong Joon},\n  journal={arXiv preprint arXiv:2610.08775},\n  year={2026}\n}",
-    "image": "pictures/sonthalia2026bottle-thumb.png",
-    "image_alt": "A glass bottle with a small friendly robot curled up inside it, corked",
-    "links": [
-      {
-        "text": "Project",
-        "url": "https://bottled-agents.com/"
-      }
-    ],
-    "abstract": "Calling a large language model for millions of similar tasks can be expensive. BOTTLED tests whether an AI agent can build a reusable programme or small model instead, under fixed budgets. Strong task performance does not always translate into good reusable solutions, but successful agents can cut costs substantially.",
-    "rtai_tags": [
-      "LLMAG"
     ]
   },
   {
@@ -283,32 +404,6 @@ const publicationsData = [
     "rtai_tags": [
       "PILM",
       "LLMAG"
-    ]
-  },
-  {
-    "id": "evgenii2026futureprobes",
-    "title": "Predicting Future Behaviors in Reasoning Models Enables Better Steering",
-    "authors": [
-      "evgenii_kortukov",
-      "piotr_komorowski",
-      "florian_klein",
-      "paula_engl",
-      "gabriele_sarti",
-      "seong_joon_oh",
-      "sebastian_lapuschkin",
-      "wojciech_samek"
-    ],
-    "venue": "arXiv",
-    "year": "2026",
-    "url": "https://arxiv.org/abs/2606.11172",
-    "bibtex": "@article{evgenii2026futureprobes,\n  title={Predicting Future Behaviors in Reasoning Models Enables Better Steering},\n  author={Kortukov, Evgenii and Komorowski, Piotr and Klein, Florian and Engl, Paula and Sarti, Gabriele and Oh, Seong Joon and Lapuschkin, Sebastian and Samek, Wojciech},\n  journal={arXiv preprint arXiv:2606.11172},\n  year={2026}\n}",
-    "image": "pictures/evgenii2026futureprobes-thumb.png",
-    "image_alt": "A crystal ball with a small arrow inside it",
-    "links": [],
-    "abstract": "To steer a reasoning model, you have to act before it does, not after. Existing methods read internal features that merely detect behaviour in text the model has already written, which says little about what comes next. We instead train probes to forecast future behaviour from mid-reasoning, then steer by picking the sentence most likely to lead where we want. This removes almost all of the quality loss that activation steering causes, and even works in cases where activation steering fails outright.",
-    "rtai_tags": [
-      "LRM",
-      "LLMSV"
     ]
   },
   {

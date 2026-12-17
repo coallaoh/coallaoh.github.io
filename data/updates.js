@@ -3,6 +3,11 @@
 // The FE will render the latest 5 items.
 const updatesData = [
   {
+    "date": "2026-12-17",
+    "id": "update-2026-12-17-iclr27-acceptance",
+    "html": "17 December 2026. Six papers accepted at ICLR 2027: <a href=\"#bilal2027subset\">Random Subset Rankings</a>, <a href=\"#gavrikov2027samesame\">Same same, but different</a>, <a href=\"#peng2027bindsplit\">BindSplit</a>, <a href=\"#won2026failstep\">Let's Fail Step by Step</a>, <a href=\"#sonthalia2026bottle\">Agent in a Bottle</a> and <a href=\"#evgenii2026futureprobes\">Future Behaviour Probes</a>."
+  },
+  {
     date: '2026-10-12',
     id: 'update-2026-10-12-naacl27-senior-area-chair',
     html: "12 October 2026. I will serve as senior area chair for NAACL 2027."
