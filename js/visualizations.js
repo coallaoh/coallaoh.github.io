@@ -1,5 +1,7 @@
 // Global variables to store chart data and state
 let topicChart = null;
+// True when the chart shows each community's share of a year instead of counts.
+let normalised = false;
 let chartData = null;
 let communityVisibility = {};
 let communityColors = {};
@@ -187,6 +189,7 @@ async function createStackedBarChart(ctx, yearCommunityMap) {
     return {
       label: community,
       data: years.map(year => yearCommunityMap[year][community] || 0),
+      counts: years.map(year => yearCommunityMap[year][community] || 0),
       backgroundColor: communityColors[community],
       borderColor: 'transparent',
       borderWidth: 0,
@@ -222,7 +225,8 @@ async function createStackedBarChart(ctx, yearCommunityMap) {
               const theme = context.dataset.label;
               const year = context.label;
               const here = (context.parsed.y || 0).toFixed(1);
-              return `${theme}: ${here} in ${year}`;
+              return normalised ?
+                `${theme}: ${here}% of ${year}` : `${theme}: ${here} in ${year}`;
             },
             labelColor: function(context) {
               return {
@@ -325,8 +329,33 @@ async function createStackedBarChart(ctx, yearCommunityMap) {
     ctx.style.cursor = 'default';
   });
   
+  const normaliseButton = document.getElementById('normaliseToggle');
+  if (normaliseButton) {
+    normaliseButton.addEventListener('click', () => setNormalised(!normalised));
+  }
+
   // Create custom community filter toggles with areas shown, using area-sorted communities
   await createCommunityToggles(areaSortedCommunities);
+}
+
+// Switch the chart between paper counts and each community's share of a year.
+function setNormalised(on) {
+  normalised = on;
+  const datasets = topicChart.data.datasets;
+  const totals = datasets[0].counts.map((_, i) =>
+    datasets.reduce((sum, d) => sum + d.counts[i], 0));
+  datasets.forEach(d => {
+    d.data = on ? d.counts.map((c, i) => totals[i] ? 100 * c / totals[i] : 0) : [...d.counts];
+  });
+  const y = topicChart.options.scales.y;
+  y.max = on ? 100 : undefined;
+  y.title.text = on ? 'Share of Papers (%)' : 'Number of Papers';
+  const button = document.getElementById('normaliseToggle');
+  if (button) {
+    button.textContent = on ? 'Show paper counts' : 'Show shares (%)';
+    button.setAttribute('aria-pressed', on);
+  }
+  topicChart.update();
 }
 
 // Helper function to adjust color brightness
