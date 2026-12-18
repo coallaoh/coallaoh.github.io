@@ -604,7 +604,9 @@ const publicationsData = [
     "image": "pictures/stefano2026implicit-thumb.png",
     "links": [],
     "abstract": "A model that learns how to learn should cope with more than one fixed kind of task. We develop a framework for this goal and introduce TAIL, a model that can handle different input types and label sets. It learns from a few examples and can transfer to new domains and kinds of data.",
-    "rtai_tags": [],
+    "rtai_tags": [
+      "OOD"
+    ],
     "image_alt": "A Swiss army knife with several tools folded out"
   },
   {
@@ -1582,7 +1584,10 @@ const publicationsData = [
     "image_alt": "Two dice and a handshake",
     "links": [],
     "abstract": "How do language models cooperate or compete when they interact repeatedly? We put them through familiar game-theory tasks and find that they can pursue their own interests yet struggle to coordinate. Extra information or prompts about the opponent can change their behaviour. These experiments offer a way to study social decision-making in AI.",
-    "rtai_tags": []
+    "rtai_tags": [
+      "LLMAG",
+      "ELM"
+    ]
   },
   {
     "id": "han2023iccv",
@@ -1859,7 +1864,9 @@ const publicationsData = [
     "image_alt": "A tree diagram made of thick branches with round leaves",
     "links": [],
     "abstract": "Training a text classifier from a few examples is easier if we can generate useful variations. Our method uses grammar rules to produce sentences that preserve meaning while changing structure. We also study how to split the resulting data for training and validation, since that choice strongly affects whether augmentation helps.",
-    "rtai_tags": []
+    "rtai_tags": [
+      "SyDa"
+    ]
   },
   {
     "id": "choe2022tpami",
@@ -2006,7 +2013,9 @@ const publicationsData = [
       }
     ],
     "abstract": "An ImageNet photo may contain several objects even though its training label names only one. We use a stronger classifier to supply richer labels for whole images and individual regions. Training with these improved labels helps models learn from information that the original annotations leave out.",
-    "rtai_tags": []
+    "rtai_tags": [
+      "NoLa"
+    ]
   },
   {
     "id": "chun2021cvpr",
@@ -2366,7 +2375,11 @@ const publicationsData = [
       }
     ],
     "abstract": "CutMix creates a training image by pasting a patch from one image into another and mixing their labels. The model must learn from several parts of an image instead of relying on one easy clue. This simple augmentation improves classification and helps models locate the features behind their predictions.",
-    "rtai_tags": []
+    "rtai_tags": [
+      "WSOL",
+      "OODD",
+      "AAML"
+    ]
   },
   {
     "id": "baek2019iccv",
@@ -2610,7 +2623,9 @@ const publicationsData = [
     "image_alt": "A film clapperboard with two small name tags",
     "links": [],
     "abstract": "A video description should keep track of who is who across frames and use names or pronouns appropriately. We introduce data and training methods that link people to the phrases that describe them. This helps a model generate descriptions with consistent references to the same person.",
-    "rtai_tags": []
+    "rtai_tags": [
+      "VLM"
+    ]
   },
   {
     "id": "joon2016eccv",
